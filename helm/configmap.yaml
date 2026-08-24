@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: hawk-property-config
+  namespace: test
+data:
+  appName: "hawk-property-config"
+  example: "this is hawk property config"
